@@ -397,7 +397,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCV();});
                 <button class="project-filter-btn px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 active-tab transition-all" data-filter="all">All Projects</button>
                 <button class="project-filter-btn px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 transition-all" data-filter="ml">Machine Learning</button>
                 <button class="project-filter-btn px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 transition-all" data-filter="dl">Deep Learning</button>
-                <button class="project-filter-btn px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 transition-all" data-filter="web">Web Development</button>
+                <button class="project-filter-btn px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 transition-all" data-filter="viz">Data Visualization</button>
             </div>
 
             <!-- Project Cards Grid -->
@@ -493,32 +493,32 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCV();});
                     </div>
                 </div>
 
-                <!-- Project 4: GameStoB Website -->
-                <div class="project-card w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)] bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between" data-category="web">
-<div class="asset-wrap aspect-[16/10]"><img class="asset" src="images/project-gamestob.jpg" alt="Foto project: GameStoB Website" loading="lazy" onerror="assetMissing(this)"><div class="ph"><i class="fa-regular fa-image text-2xl"></i><span>Foto project: GameStoB Website<br><small>images/project-gamestob.jpg</small></span></div></div>
+                                <!-- Project 4: Credit Risk Dashboard -->
+                <div class="project-card w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)] bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between" data-category="viz">
+<div class="asset-wrap aspect-[16/10]"><img class="asset" src="images/project-credit-risk.jpg" alt="Foto project: Credit Risk Dashboard" loading="lazy" onerror="assetMissing(this)"><div class="ph"><i class="fa-regular fa-image text-2xl"></i><span>Foto project: Credit Risk Dashboard<br><small>images/project-credit-risk.jpg</small></span></div></div>
                     <div class="p-7 space-y-4">
                         <div class="flex items-center justify-between">
-                            <span class="px-3.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">Front-End Web Development</span>
-                            <span class="text-xs text-slate-400 font-medium">Feb – Jun 2026</span>
+                            <span class="px-3.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">Data Visualization</span>
+                            <span class="text-xs text-slate-400 font-medium">2026</span>
                         </div>
-                        <h3 class="text-xl font-bold text-slate-900 hover:text-[#4A7FA8] transition-colors cursor-pointer" onclick="openProjectModal('gamestob')">
-                            GameStoB - Game Store Website 🔗
+                        <h3 class="text-xl font-bold text-slate-900 hover:text-[#4A7FA8] transition-colors cursor-pointer" onclick="openProjectModal('credit-risk')">
+                            Consumer Credit & Paylater Default Risk Dashboard 🔗
                         </h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Developed a multi-page game store website featuring promotions, latest releases, best sellers, and product filtering/sorting.
+                            An interactive dashboard exploring factors associated with consumer credit and paylater default.
                         </p>
                         <div class="flex flex-wrap gap-2 pt-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">HTML5</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">CSS3</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">JavaScript</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">Tableau</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">Data Visualization</span>
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-xs text-slate-700 font-semibold">Credit Risk Analysis</span>
                         </div>
                     </div>
                     <div class="px-7 py-4 border-t border-slate-100 bg-slate-50/60 flex items-center justify-between text-xs font-bold">
-                        <button onclick="openProjectModal('gamestob')" class="text-[#4A7FA8] hover:underline flex items-center gap-1.5">
+                        <button onclick="openProjectModal('credit-risk')" class="text-[#4A7FA8] hover:underline flex items-center gap-1.5">
                             <span>View Details</span>
                             <i class="fa-solid fa-chevron-right text-[10px]"></i>
                         </button>
-                        <a href="https://github.com/davinaoktaviani/gamestob-game-store" target="_blank" class="text-slate-500 hover:text-slate-900"><i class="fa-brands fa-github text-lg"></i></a>
+                        <a href="https://public.tableau.com/views/fintech22026/Dashboard1" target="_blank" rel="noopener noreferrer" title="Open dashboard" class="text-slate-500 hover:text-slate-900"><i class="fa-solid fa-arrow-up-right-from-square text-lg"></i></a>
                     </div>
                 </div>
 
@@ -763,17 +763,17 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCV();});
                 ],
                 tech: ['Python', 'TensorFlow / PyTorch', 'LSTM', 'Dropout', 'Sliding Window', 'RMSE / MAE / MAPE']
             },
-            'gamestob': {
-                title: 'GameStoB - Game Store Website',
-                badge: 'Front-End Web Development',
-                period: 'Feb 2026 – Jun 2026',
-                description: 'Developed a multi-page game store website as a front-end web development project.',
+                        'credit-risk': {
+                title: 'Consumer Credit & Paylater Default Risk Dashboard',
+                badge: 'Data Visualization',
+                period: '2026',
+                description: 'An interactive dashboard exploring factors associated with consumer credit and paylater default.',
                 highlights: [
-                    'Designed and developed a multi-page game store website featuring promotions, latest releases, best sellers, and a product catalog.',
-                    'Implemented product filtering, sorting, responsive navigation, and simulated purchase and payment flows.',
-                    'Built interactive web interfaces using HTML, CSS, and JavaScript.'
+                    'Analyzed 10,000 borrowers, finding a 25.38% default rate (90+ DPD).',
+                    'Identified the highest-risk segment: 7+ active applications and DTI &gt;3x (99.11% default).',
+                    'Found default rates vary sharply by limit utilization (0.43%–91.98%) but little by employment status (23.98%–25.78%).'
                 ],
-                tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Web Design']
+                tech: ['Tableau', 'Data Visualization', 'Credit Risk Analysis']
             },
             'song-rec': {
                 title: 'Content-Based Song Recommender',
